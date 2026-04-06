@@ -1,0 +1,379 @@
+@import './style/index.css';
+
+/* 首页背景图（勿用 --vp-c-bg 承载 url） */
+:root {
+  --vp-home-bg-image: url('https://raw.githubusercontent.com/Miooowo/miowo_photobed/main/STS2/events/self_help_book.png');
+}
+
+/* 亮色首页：暖色叠层与图融合，并减轻暗部上「死黑字」的感觉 */
+:root:not(.dark) body:has(#VPContent.is-home) {
+  background-color: var(--vp-c-bg);
+  background-image:
+    linear-gradient(
+      165deg,
+      rgba(250, 247, 239, 0.85) 0%,
+      rgba(244, 236, 224, 0.72) 42%,
+      rgba(236, 226, 210, 0.65) 100%
+    ),
+    var(--vp-home-bg-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 暗色首页：轻微压暗，与主题底衔接 */
+.dark body:has(#VPContent.is-home) {
+  background-color: var(--vp-c-bg);
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(23, 22, 28, 0.5) 0%,
+      rgba(23, 22, 28, 0.28) 55%,
+      rgba(23, 22, 28, 0.4) 100%
+    ),
+    var(--vp-home-bg-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.VPContent.is-home {
+  background-color: transparent;
+}
+
+/* 首页 features 上方：事件叙述（与选项列同宽、右对齐） */
+body:has(#VPContent.is-home) .home-event-intro {
+  box-sizing: border-box;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: max(24px, env(safe-area-inset-right));
+  padding: 4px 24px 18px;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.65;
+  text-align: left;
+  color: var(--vp-c-text-1);
+}
+
+@media (min-width: 640px) {
+  body:has(#VPContent.is-home) .home-event-intro {
+    font-size: 18px;
+    line-height: 1.7;
+  }
+}
+
+@media (min-width: 960px) {
+  body:has(#VPContent.is-home) .home-event-intro {
+    font-size: 19px;
+  }
+}
+
+body:has(#VPContent.is-home) .home-event-intro p {
+  margin: 0;
+}
+
+body:has(#VPContent.is-home) .home-event-intro p + p {
+  margin-top: 0.9em;
+}
+
+body:has(#VPContent.is-home) .home-event-intro__after-blank {
+  margin-top: 1.25em;
+}
+
+body:has(#VPContent.is-home) .home-event-intro__question {
+  margin-top: 1.25em;
+}
+
+body:has(#VPContent.is-home) .home-event-intro__book-title {
+  font-size: 1.12em;
+  font-weight: 700;
+  color: var(--vp-c-brand-1);
+  letter-spacing: 0.02em;
+}
+
+@media (min-width: 640px) {
+  body:has(#VPContent.is-home) .home-event-intro__book-title {
+    font-size: 1.15em;
+  }
+}
+
+/* 对应文案里的 [red]…[/red]，写作 <span class="sts-narration-red"> */
+body:has(#VPContent.is-home) .sts-narration-red {
+  color: #b91c1c;
+  font-weight: 700;
+  text-shadow: 0 0 12px rgba(185, 28, 28, 0.35);
+}
+
+.dark body:has(#VPContent.is-home) .sts-narration-red {
+  color: #f87171;
+  text-shadow: 0 0 14px rgba(248, 113, 113, 0.25);
+}
+
+:root:not(.dark) body:has(#VPContent.is-home) .home-event-intro {
+  text-shadow: 0 1px 0 rgba(255, 252, 245, 0.75);
+}
+
+/* --------------------------------------------------------------------------
+   首页纵向压缩：减少默认大留白，降低一屏内出现滚动条的概率
+   -------------------------------------------------------------------------- */
+body:has(#VPContent.is-home) .VPHome {
+  margin-bottom: 28px;
+}
+
+@media (min-width: 768px) {
+  body:has(#VPContent.is-home) .VPHome {
+    margin-bottom: 36px;
+  }
+}
+
+body:has(#VPContent.is-home) .VPHero {
+  padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 28px);
+  padding-bottom: 20px;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+@media (min-width: 640px) {
+  body:has(#VPContent.is-home) .VPHero {
+    padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 36px);
+    padding-bottom: 24px;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+@media (min-width: 960px) {
+  body:has(#VPContent.is-home) .VPHero {
+    padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 32px);
+    padding-bottom: 20px;
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
+
+body:has(#VPContent.is-home) .VPHero .actions {
+  padding-top: 14px;
+}
+
+@media (min-width: 640px) {
+  body:has(#VPContent.is-home) .VPHero .actions {
+    padding-top: 18px;
+  }
+}
+
+body:has(#VPContent.is-home) .VPHero .tagline {
+  padding-top: 6px;
+}
+
+@media (min-width: 640px) {
+  body:has(#VPContent.is-home) .VPHero .tagline {
+    padding-top: 8px;
+  }
+}
+
+/* 有图时略缩小右侧插图区域高度，少占纵向空间 */
+@media (min-width: 960px) {
+  body:has(#VPContent.is-home) .VPHero.has-image .image-container {
+    width: 260px;
+    height: 260px;
+  }
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures.VPFeatures {
+  padding-top: 4px;
+  padding-bottom: 8px;
+}
+
+body:has(#VPContent.is-home) .VPFooter {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* 仍略超长时：细滚动条 + 轨道半透明，减少「粗条」存在感（Firefox / Chromium） */
+html:has(#VPContent.is-home) {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(86, 158, 155, 0.45) transparent;
+}
+
+html:has(#VPContent.is-home)::-webkit-scrollbar {
+  width: 8px;
+}
+
+html:has(#VPContent.is-home)::-webkit-scrollbar-thumb {
+  background: rgba(86, 158, 155, 0.45);
+  border-radius: 999px;
+}
+
+html:has(#VPContent.is-home)::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* 亮色 + 全屏图：副标题行（.text）与 tagline 提亮，靠阴影压在复杂背景上可读 */
+:root:not(.dark) body:has(#VPContent.is-home) .VPHero .text {
+  color: #fff9ef;
+  text-shadow:
+    0 1px 2px rgba(24, 18, 14, 0.78),
+    0 0 18px rgba(250, 238, 216, 0.4);
+}
+
+:root:not(.dark) body:has(#VPContent.is-home) .VPHero .tagline {
+  color: rgba(255, 248, 236, 0.92);
+  text-shadow: 0 1px 5px rgba(24, 18, 14, 0.62);
+}
+
+/* --------------------------------------------------------------------------
+   首页 Features：杀戮尖塔事件选项式长条按钮（六边形尖角 + 青绿描边 + 金标题）
+   -------------------------------------------------------------------------- */
+body:has(#VPContent.is-home) .VPHomeFeatures {
+  --sts-choice-bg: rgba(26, 29, 35, 0.88);
+  --sts-choice-border: #569e9b;
+  --sts-choice-title: #f1d38b;
+  --sts-choice-text: #e8eaec;
+  --sts-choice-hl: #9cdbd8;
+  --sts-choice-hl-alt: #f0a8c8;
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .container {
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: max(24px, env(safe-area-inset-right));
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .items {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 10px;
+  margin: 0;
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .item,
+body:has(#VPContent.is-home) .VPHomeFeatures .item.grid-2,
+body:has(#VPContent.is-home) .VPHomeFeatures .item.grid-3,
+body:has(#VPContent.is-home) .VPHomeFeatures .item.grid-4,
+body:has(#VPContent.is-home) .VPHomeFeatures .item.grid-6 {
+  width: 100% !important;
+  max-width: 100%;
+  padding: 0;
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .VPFeature {
+  height: auto;
+  border: none;
+  border-radius: 0;
+  background-color: var(--sts-choice-bg);
+  clip-path: polygon(0% 0%, 100% 0%, 96% 50%, 100% 100%, 0% 100%, 4% 50%);
+  filter:
+    drop-shadow(1px 0 0 var(--sts-choice-border))
+    drop-shadow(-1px 0 0 var(--sts-choice-border))
+    drop-shadow(0 1px 0 var(--sts-choice-border))
+    drop-shadow(0 -1px 0 var(--sts-choice-border));
+  transition:
+    filter 0.2s ease,
+    background-color 0.2s ease;
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .VPFeature.link:hover {
+  background-color: rgba(34, 38, 46, 0.92);
+  filter:
+    drop-shadow(1px 0 0 #6ec8c4)
+    drop-shadow(-1px 0 0 #6ec8c4)
+    drop-shadow(0 1px 0 #6ec8c4)
+    drop-shadow(0 -1px 0 #6ec8c4);
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .VPFeature .box {
+  align-items: flex-start;
+  text-align: left;
+  padding: 14px 11% 14px 10%;
+  min-height: 0;
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .VPFeature .icon,
+body:has(#VPContent.is-home) .VPHomeFeatures .VPFeature .box picture,
+body:has(#VPContent.is-home) .VPHomeFeatures .VPFeature .box > img {
+  display: none;
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .VPFeature .title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  color: var(--sts-choice-title);
+}
+
+@media (min-width: 640px) {
+  body:has(#VPContent.is-home) .VPHomeFeatures .VPFeature .title {
+    font-size: 19px;
+  }
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .VPFeature .details {
+  flex-grow: 0;
+  margin: 0;
+  padding-top: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--sts-choice-text);
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .VPFeature .details code {
+  font-size: 0.92em;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  background: rgba(86, 158, 155, 0.2);
+  color: var(--sts-choice-hl);
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .sts-feature-hl {
+  color: var(--sts-choice-hl);
+  font-weight: 600;
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .sts-feature-hl-alt {
+  color: var(--sts-choice-hl-alt);
+  font-weight: 600;
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .VPFeature .link-text {
+  padding-top: 10px;
+}
+
+body:has(#VPContent.is-home) .VPHomeFeatures .VPFeature .link-text-value {
+  color: var(--sts-choice-hl);
+}
+
+/* --------------------------------------------------------------------------
+   附魔图鉴：无 outline / 无右侧 aside 时，主栏向右扩展利用留白
+   （需 frontmatter：aside: false + pageClass: doc-wide-enchantments）
+   -------------------------------------------------------------------------- */
+.Layout.doc-wide-enchantments .VPDoc:not(.has-aside) .content-container {
+  max-width: none !important;
+}
+
+.Layout.doc-wide-enchantments .VPDoc .content {
+  max-width: none !important;
+}
+
+@media (min-width: 1280px) {
+  .Layout.doc-wide-enchantments .VPDoc .container {
+    max-width: none;
+    width: 100%;
+  }
+
+  .Layout.doc-wide-enchantments .VPDoc .content {
+    min-width: 0;
+    flex: 1;
+  }
+}
+
+/* 宽屏下 VPContent 为居中 1440 栏预留的右侧内边距收回，给正文 + 表格 */
+@media (min-width: 1440px) {
+  .Layout.doc-wide-enchantments #VPContent.has-sidebar {
+    padding-right: max(24px, env(safe-area-inset-right, 0px));
+  }
+}

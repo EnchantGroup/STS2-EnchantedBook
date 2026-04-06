@@ -1,0 +1,100 @@
+/**
+ * 主题色取自首页背景图（深灰石地、酒红、金框、品红描边）
+ * 覆盖 VitePress 默认 --vp-c-*，亮色/暗色各一套
+ */
+
+/* ---------- 亮色（偏暖纸色 + 深金品牌色） ---------- */
+:root {
+  --vp-c-bg: #f4f1ea;
+  --vp-c-bg-alt: #e8e4da;
+  --vp-c-bg-elv: #faf8f3;
+  --vp-c-bg-soft: #ebe6dc;
+
+  --vp-c-border: #cfc6b8;
+  --vp-c-divider: #ddd5c9;
+  --vp-c-gutter: #e5dfd3;
+
+  /* 略提亮，避免在暖灰底上显得「闷黑」 */
+  --vp-c-text-1: #3d3730;
+  --vp-c-text-2: #6e6558;
+  --vp-c-text-3: #958a7c;
+
+  /* 品牌：书框金色（深一档保证浅色背景上的对比度） */
+  --vp-c-brand-1: #8a6b12;
+  --vp-c-brand-2: #a67c1a;
+  --vp-c-brand-3: #6e5610;
+  --vp-c-brand-soft: rgba(180, 140, 40, 0.18);
+
+  /* 提示块等与品牌一致 */
+  --vp-c-tip-1: var(--vp-c-brand-1);
+  --vp-c-tip-2: var(--vp-c-brand-2);
+  --vp-c-tip-3: var(--vp-c-brand-3);
+  --vp-c-tip-soft: var(--vp-c-brand-soft);
+
+  --vp-c-note-1: var(--vp-c-brand-1);
+  --vp-c-note-2: var(--vp-c-brand-2);
+  --vp-c-note-3: var(--vp-c-brand-3);
+  --vp-c-note-soft: var(--vp-c-brand-soft);
+
+  /* 首页大标题渐变：酒红 → 金 → 品红高光 */
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(
+    125deg,
+    #7f1d1d 0%,
+    #c9a227 48%,
+    #d9468f 100%
+  );
+
+  /* Hero 图标光晕：暗红褐底 + 微金 */
+  --vp-home-hero-image-background-image: linear-gradient(
+    135deg,
+    #3d1518 0%,
+    #2a1a12 45%,
+    #4a3510 100%
+  );
+  --vp-home-hero-image-filter: blur(120px);
+}
+
+/* ---------- 暗色（与插图氛围一致） ---------- */
+.dark {
+  --vp-c-bg: #17161c;
+  --vp-c-bg-alt: #121117;
+  --vp-c-bg-elv: #1f1d24;
+  --vp-c-bg-soft: #221f27;
+
+  --vp-c-border: #3d343c;
+  --vp-c-divider: #2e282f;
+  --vp-c-gutter: #0d0c10;
+
+  --vp-c-text-1: #ece8df;
+  --vp-c-text-2: #a39a8f;
+  --vp-c-text-3: #6f6860;
+
+  --vp-c-brand-1: #e8c86a;
+  --vp-c-brand-2: #f5d67a;
+  --vp-c-brand-3: #b8942a;
+  --vp-c-brand-soft: rgba(232, 200, 106, 0.16);
+
+  --vp-c-tip-1: var(--vp-c-brand-1);
+  --vp-c-tip-2: var(--vp-c-brand-2);
+  --vp-c-tip-3: var(--vp-c-brand-3);
+  --vp-c-tip-soft: var(--vp-c-brand-soft);
+
+  --vp-c-note-1: var(--vp-c-brand-1);
+  --vp-c-note-2: var(--vp-c-brand-2);
+  --vp-c-note-3: var(--vp-c-brand-3);
+  --vp-c-note-soft: var(--vp-c-brand-soft);
+
+  --vp-home-hero-name-background: linear-gradient(
+    125deg,
+    #f87171 0%,
+    #f5d67a 42%,
+    #f472b6 100%
+  );
+  --vp-home-hero-image-background-image: linear-gradient(
+    135deg,
+    #5c1a22 0%,
+    #2a1810 50%,
+    #5c4010 100%
+  );
+}

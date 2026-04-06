@@ -1,0 +1,1 @@
+Enchantments are a new Mechanic introduced in Slay the Spire 2. They are permanent, positive effects added to cards either in your Deck or in card rewards through various Events, Ancients, and Relics. A card can only have one enchantment.
