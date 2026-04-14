@@ -20,6 +20,7 @@ const sidebar: DefaultTheme.Sidebar = [
     collapsed: false,
     items: [
       { text: '什么是附魔？', link: '/guide/what-is-enchantment' },
+      { text: '如何创建附魔？', link: '/guide/create-enchantment' },
       { text: '附魔图鉴', link: '/guide/enchantments_guide' },
     ],
   },
