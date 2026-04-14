@@ -27,7 +27,8 @@ next:
 | 序号 | 章名 | 说明 |
 | --- | --- | --- |
 | 一 | [什么是附魔？](/guide/what-is-enchantment) | 附魔机制概述 |
-| 二 | [附魔图鉴](/guide/enchantments_guide) | 全部附魔来源与效果表 |
+| 二 | [如何创建附魔？](/guide/create-enchantment) | 基于现有示例总结附魔类的实现思路 |
+| 三 | [附魔图鉴](/guide/enchantments_guide) | 全部附魔来源与效果表 |
 
 > 后续章节随文档扩充在此续编；新增页面后请同步更新本目录与侧栏。
 

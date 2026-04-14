@@ -2,8 +2,8 @@
 title: 附魔图鉴
 description: 《杀戮尖塔2》全部附魔效果、来源与对象一览
 prev:
-  text: 什么是附魔？
-  link: /guide/what-is-enchantment
+  text: 如何创建附魔？
+  link: /guide/create-enchantment
 outline: false
 # 关闭右侧 aside，避免空栏占位；加宽见 custom.css → .doc-wide-enchantments
 aside: false
