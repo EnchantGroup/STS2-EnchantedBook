@@ -323,4 +323,3 @@ if (cardPlay.Card != base.Card)
 - 目标筛选很复杂：优先 `CanEnchant`
 - 文案里有动态数值：补 `CanonicalVars` 和 `RecalculateValues`
 
-如果你拿不准，最稳妥的办法就是先在 `docs/Core/Enchantments` 里找一个最像你的现成样例，从最小骨架改起，而不是一上来把所有 override 都写满。
